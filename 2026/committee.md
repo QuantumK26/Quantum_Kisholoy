@@ -699,7 +699,6 @@ SOA
 
 <p style="margin:5px 0 0; font-size:14px;">
 Director, Harish-Chandra Research Institute (HRI)<br>
-SOA
 </p>
 
 </div>
