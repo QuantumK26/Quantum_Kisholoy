@@ -662,6 +662,50 @@ SOA
 
 </div>
 
+<!-- ===================================== -->
+<!-- 2. Prof. Ujjwal Sen         -->
+<!-- ===================================== -->
+
+
+<div style="
+  width:240px;
+  min-height:125px;
+  border:1px solid #d8e2e8;
+  border-radius:12px;
+  padding:45px 15px 15px;
+  position:relative;
+  box-shadow:0 3px 10px rgba(0,0,0,0.07);
+">
+
+<img src="/Quantum_Kisholoy/assets/2026/Ujjwal.jpeg"
+     alt="Prof. Ujjwal Sen"
+     style="
+       position:absolute;
+       top:-32px;
+       left:50%;
+       transform:translateX(-50%);
+       width:64px;
+       height:64px;
+       border-radius:50%;
+       object-fit:cover;
+       border:3px solid white;
+       box-shadow:0 0 0 2px #159957;
+     ">
+
+<a href="https://scholar.google.com/citations?user=qBJl9vkAAAAJ&hl=en"
+   target="_blank">
+<strong>Prof. Ujjwal Sen</strong>
+</a>
+
+<p style="margin:5px 0 0; font-size:14px;">
+Director, Harish-Chandra Research Institute (HRI)<br>
+SOA
+</p>
+
+</div>
+
+
+
 
 <!-- ===================================== -->
 <!-- 3. Prof. Anirban Pathak               -->
