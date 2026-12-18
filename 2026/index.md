@@ -131,7 +131,9 @@ Jirania, West Tripura, India - 799046.
 
 ### Important Dates
 
-* <span style="color: #d9534f; font-size: 1.2em; font-weight: bold;">Abstract Submission Deadline (Extended): [January 11, 2027]</span>
+* <span style="color: #d9534f !important; font-size: 1.2em !important; font-weight: bold !important;">
+  Abstract Submission Deadline (Extended): January 05, 2027
+</span>
 * **Notification of Abstract Acceptance (Talks):** [Updated Date, e.g., January 15, 2027]
 * **Registration Deadline:** January 15, 2027
 * **Conference Dates:** January 22–24, 2027 (Online)
