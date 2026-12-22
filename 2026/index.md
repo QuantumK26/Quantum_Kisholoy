@@ -91,13 +91,12 @@ Jirania, West Tripura, India - 799046.
   border-left: 4px solid #159957;
   border-radius: 7px;
   background: #f8fbfd;
-  font-size: 12px;
-  line-height: 1.7;
+  line-height: 1.6;
 ">
 
-<strong style="color: #159957; font-size: 13px;">
-  📅 Important Dates
-</strong>
+  <strong style="color: #159957; font-size: 15px;">
+    📅 Important Dates
+  </strong>
 
 <div style="margin-top: 5px;">
   <span style="color: #159957;">●</span>
