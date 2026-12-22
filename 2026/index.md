@@ -97,14 +97,14 @@ Jirania, West Tripura, India - 799046.
 
 <!-- <div style="margin-top: 5px;">
 <span style="color: #159957;">●</span>
-<strong>Abstract Submission Deadline:</strong>
-<strong style="color: #f57c00; white-space: nowrap;">30.11.2026</strong>
+<strong>Abstract Submission Deadline (Extended): </strong>
+<strong style="color: #f57c00; white-space: nowrap;">January 11, 2027</strong>
 </div>
 
 <div>
 <span style="color: #159957;">●</span>
-<strong>Acceptance of Abstract for Talk:</strong>
-<strong style="color: #f57c00; white-space: nowrap;">18.12.2026</strong>
+<strong>Notification of Abstract Acceptance (Talks):</strong>
+<strong style="color: #f57c00; white-space: nowrap;">January 15, 2027</strong>
 </div>
 
 <div>
@@ -122,23 +122,41 @@ Jirania, West Tripura, India - 799046.
 <div>
 <span style="color: #159957;">●</span>
 <strong>Registration Deadline:</strong>
-<strong style="color: #f57c00; white-space: nowrap;">15.01.2027</strong>
+<strong style="color: #f57c00; white-space: nowrap;">January 15, 2027</strong>
 </div>
 
 
 <div>
 <span style="color: #159957;">●</span>
 <strong>Conference Dates:</strong>
-<strong style="color: #f57c00; white-space: nowrap;">22.01.2027 – 24.01.2027</strong>
+<strong style="color: #f57c00; white-space: nowrap;">January 22–24, 2027 (Online)</strong>
 </div> -->
 
-* <span style="color: #d9534f; font-size: 1.2em; font-weight: bold;">Abstract Submission Deadline (Extended): January 11, 2027</span>
+< <div style="margin-top: 5px;">
+<span style="color: #159957;">●</span>
+<strong>Abstract Submission Deadline (Extended): </strong>
+<strong style="color: #f57c00; white-space: nowrap;">January 11, 2027</strong>
+</div>
 
-* **Notification of Abstract Acceptance (Talks):** January 15, 2027
-* 
-* **Registration Deadline:** January 15, 2027
-* 
-* **Conference Dates:** January 22–24, 2027 (Online)
+<div>
+<span style="color: #159957;">●</span>
+<strong>Notification of Abstract Acceptance (Talks):</strong>
+<strong style="color: #f57c00; white-space: nowrap;">January 15, 2027</strong>
+</div>
+
+<div>
+<span style="color: #159957;">●</span>
+<strong>Registration Deadline:</strong>
+<strong style="color: #f57c00; white-space: nowrap;">January 15, 2027</strong>
+</div>
+
+
+<div>
+<span style="color: #159957;">●</span>
+<strong>Conference Dates:</strong>
+<strong style="color: #f57c00; white-space: nowrap;">January 22–24, 2027 (Online)</strong>
+</div> >
+
 
 </div>
 </div>
