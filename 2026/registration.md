@@ -127,24 +127,15 @@ Registration for **Quantum Kisholoy - I** is mandatory for all participants. But
 ">
 
 <div style="white-space: nowrap;">
-<strong>Abstract Submission Deadline:</strong>
-<strong style="color: #f57c00;">30.11.2026</strong>
+<strong>Abstract Submission Deadline(Extended):</strong>
+<strong style="color: #f57c00;">11.01.2027</strong>
 </div>
 
 <div style="white-space: nowrap;">
 <strong>Acceptance of Abstract for Talk:</strong>
-<strong style="color: #f57c00;">18.12.2026</strong>
+<strong style="color: #f57c00;">15.01.2027</strong>
 </div>
 
-<div style="white-space: nowrap;">
-<strong>Poster Submission Starts:</strong>
-<strong style="color: #f57c00;">18.12.2026</strong>
-</div>
-
-<div style="white-space: nowrap;">
-<strong>Poster Submission Deadline:</strong>
-<strong style="color: #f57c00;">05.01.2027</strong>
-</div>
 
 <div style="white-space: nowrap;">
 <strong>Registration Deadline:</strong>
