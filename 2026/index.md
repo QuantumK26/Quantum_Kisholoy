@@ -132,9 +132,10 @@ Jirania, West Tripura, India - 799046.
 </div> -->
 
 
-* <span style="color: #d9534f; font-size: 1.2em; font-weight: bold;">Abstract Submission Deadline (Extended): January 11, 2027</span>
-* **Notification of Abstract Acceptance (Talks):** January 15, 2027
-* **Registration Deadline:** January 15, 2027
+
+* <span style="color: #d9534f; font-size: 1.2em; font-weight: bold;">Abstract Submission Deadline (Extended): January 11, 2027</span>  
+* **Notification of Abstract Acceptance (Talks):** January 15, 2027  
+* **Registration Deadline:** January 15, 2027  
 * **Conference Dates:** January 22–24, 2027 (Online)
 
 </div>
@@ -188,7 +189,7 @@ We are interested to all the areas of quantum information, and computation which
 
 ## Quick Links
 
-**[Conference Poster](https://drive.google.com/file/d/1Sq_k1MY-1oyOUxqauhMNZUwUZmAbNA44/view?usp=sharing)** &nbsp;&nbsp; | &nbsp;&nbsp;
+**[Conference Poster](https://drive.google.com/file/d/1VnymL3TiD6Y929da124ch6SemgOWcLdZ/view?usp=sharing)** &nbsp;&nbsp; | &nbsp;&nbsp;
 🎤 **[Keynote & Invited Speakers](./speakers)** &nbsp;&nbsp; | &nbsp;&nbsp;
 👥 **[Conference Committee](./committee)** &nbsp;&nbsp; | &nbsp;&nbsp;
 📝 **[Registration & Abstract Submission](./registration)** | &nbsp;&nbsp;
