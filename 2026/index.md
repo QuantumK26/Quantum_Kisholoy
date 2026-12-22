@@ -82,6 +82,7 @@ Jirania, West Tripura, India - 799046.
 </div>
 
 
+
 <!-- IMPORTANT DATES -->
 <div style="
   padding: 8px 10px;
@@ -89,10 +90,11 @@ Jirania, West Tripura, India - 799046.
   border-left: 4px solid #159957;
   border-radius: 7px;
   background: #f8fbfd;
-  line-height: 1.6;
+  font-size: 12px;
+  line-height: 1.7;
 ">
 
-  <strong style="color: #159957; font-size: 15px;">
+  <strong style="color: #159957; font-size: 13px;">
     📅 Important Dates
   </strong>
 
@@ -101,7 +103,7 @@ Jirania, West Tripura, India - 799046.
     <strong style="color: #d9534f;">
       Abstract Submission Deadline (Extended):
     </strong>
-    <strong style="color: #d9534f; white-space: nowrap;">
+    <strong style="color: #d9534f;">
       January 11, 2027
     </strong>
   </div>
