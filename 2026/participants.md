@@ -8,7 +8,7 @@ title: "Quantum Kisholoy - I"
 ---
 # Participants
 
-The list of registered participants for **Quantum Kisholoy - I**.
+The list of participants for **Quantum Kisholoy - I**.
 
 | Sl. No. | Participant Name | Institution |
 |:---:|:---|:---|
