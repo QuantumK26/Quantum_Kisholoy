@@ -128,7 +128,7 @@ Registration for **Quantum Kisholoy - I** is mandatory for all participants. But
 
 <div style="white-space: nowrap;">
 <strong>Abstract Submission Deadline(Extended):</strong>
-<strong style="color: #f57c00;">11.01.2027</strong>
+<strong style="color: #FF0000;">11.01.2027</strong>
 </div>
 
 <div style="white-space: nowrap;">
